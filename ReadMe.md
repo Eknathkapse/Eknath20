@@ -1,5 +1,9 @@
 # 💫 About Me:
-i,m Fresher <br>I,m Complate my BCA <br>i,m Currently in MCA Study <br>i,m Looking for the opportunity in Data Analystic<br>i,m looking for intership and job <br>i,m Add Project 
+🎓 BCA Graduate | MCA Student
+📊 Aspiring Data Analyst
+💻 Skills: Excel | SQL | Power BI | Python
+📈 Interested in Data Analytics, Data Visualization & Business Intelligence.
+🚀 Building real-world projects and looking for Data Analyst Internship and Job Opportunities.
 
 
 ## 🌐 Socials:
